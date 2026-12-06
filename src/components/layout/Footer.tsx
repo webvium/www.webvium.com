@@ -56,9 +56,6 @@ export default function Footer() {
           <div className="pointer-events-none absolute -right-16 -top-16 size-56 rounded-full bg-primary/10 blur-3xl" />
           <div className="relative grid gap-7 lg:grid-cols-[minmax(0,0.9fr)_minmax(24rem,1.1fr)] lg:items-center lg:gap-12">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
-                Stay connected
-              </p>
               <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
                 Good things are in the works.
               </h2>

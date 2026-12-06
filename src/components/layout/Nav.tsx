@@ -13,6 +13,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { useTheme } from "@/hooks/theme";
+import { usePathname } from "next/navigation";
 
 const links = [
   { label: "Browser", href: "/browser", index: "01" },
@@ -24,8 +25,14 @@ const links = [
 ];
 
 export default function Nav() {
+  const pathname = usePathname();
   const { theme, toggleTheme } = useTheme();
   const [open, setOpen] = useState(false);
+  const title = pathname === "/vpn" ? "Webvium VPN" : "Webvium";
+  const icon =
+    pathname === "/vpn"
+      ? "/images/webviumvpn.png"
+      : "/images/transparent_webvium.png";
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -44,15 +51,10 @@ export default function Nav() {
             className="flex items-center gap-2.5"
             onClick={() => setOpen(false)}
           >
-            <Image
-              src="/images/transparent_webvium.png"
-              alt="Webvium"
-              width={32}
-              height={32}
-            />
+            <Image src={icon} alt={title} width={32} height={32} />
 
             <span className="text-lg font-semibold tracking-tight">
-              Webvium
+              {title}
             </span>
           </Link>
 

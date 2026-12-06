@@ -47,6 +47,22 @@ export const metadata: Metadata = {
     images: ["https://www.webvium.com/images/webvium-banner.png"],
     creator: "@mrepol742",
   },
+  icons: {
+    icon: "/images/webvium-vpn-favicon/favicon.ico",
+    apple: "/images/webvium-vpn-favicon/apple-touch-icon.png",
+    other: [
+      {
+        rel: "icon",
+        url: "/images/webvium-vpn-favicon/favicon-32x32.png",
+        sizes: "32x32",
+      },
+      {
+        rel: "icon",
+        url: "/images/webvium-vpn-favicon/favicon-16x16.png",
+        sizes: "16x16",
+      },
+    ],
+  },
 };
 
 const status = [
@@ -131,7 +147,7 @@ function VpnGraphic() {
         </span>
         <p className="mt-6 text-xl font-semibold">Webvium VPN</p>
         <span className="mt-3 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-primary">
-          Under rework
+          TBA
         </span>
         <dl className="mt-8 w-full divide-y divide-border overflow-hidden rounded-2xl border border-border bg-background text-left">
           {status.map((item) => (
