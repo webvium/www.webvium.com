@@ -133,8 +133,9 @@ const steps = [
 ];
 
 const resources = [
+  { label: "Webvium VPN changelog", href: "/vpn/changelog" },
   {
-    label: "Download Webvium Browser on Uptodown",
+    label: "Download Webvium VPN on Uptodown",
     href: "https://webvium-vpn.en.uptodown.com/android",
   },
   { label: "Follow Webvium on GitHub", href: "https://github.com/webvium" },
@@ -166,7 +167,6 @@ const gallery = [
 const requirements = [
   { label: "Operating system", value: "Android 5.0 (Lollipop) and later" },
   { label: "Install size", value: "About 200 KB" },
-  { label: "Rendering engine", value: "Android System WebView (Chromium)" },
   { label: "Price", value: "Free, no in-app purchases" },
   { label: "Account", value: "Not required" },
   { label: "Language", value: "English" },
@@ -363,7 +363,7 @@ export default function WebviumBrowser() {
               privacy-conscious without unnecessary complexity.
             </Reveal>
             <Reveal as="p" delay={140}>
-              Built around Android's native VpnService API, Webvium VPN provides
+              Built around Android&apos;s native VpnService API, Webvium VPN provides
               a way to connect to publicly available VPN servers without
               requiring complicated manual configurations. Browse the available
               server catalog, choose a connection, and get started with just a
@@ -384,7 +384,7 @@ export default function WebviumBrowser() {
             </Reveal>
             <Reveal as="p" delay={320}>
               Webvium VPN is independently developed and distributed through
-              Uptodown, continuing the Webvium project's commitment to building
+              Uptodown, continuing the Webvium project&apos;s commitment to building
               practical, lightweight software without unnecessary overhead.
             </Reveal>
           </div>

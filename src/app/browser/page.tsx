@@ -133,7 +133,7 @@ const steps = [
 ];
 
 const resources = [
-  { label: "Webvium release changelog", href: "/changelog" },
+  { label: "Webvium Browser changelog", href: "/browser/changelog" },
   {
     label: "Get Webvium Browser on Google Play",
     href: "https://play.google.com/store/apps/details?id=com.webvium.browser",
@@ -175,7 +175,6 @@ const gallery = [
 const requirements = [
   { label: "Operating system", value: "Android 5.0 (Lollipop) and later" },
   { label: "Install size", value: "About 500 KB" },
-  { label: "Rendering engine", value: "Android System WebView (Chromium)" },
   { label: "Price", value: "Free, no in-app purchases" },
   { label: "Account", value: "Not required" },
   { label: "Language", value: "English" },

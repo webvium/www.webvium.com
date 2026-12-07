@@ -9,10 +9,11 @@ export const STATIC_ROUTES = [
   "",
   "/about",
   "/browser",
-  "/changelog",
+  "/browser/changelog",
   "/donate",
   "/downloads",
   "/vpn",
+  "/vpn/changelog",
 ] as const;
 
 function getExtensionIds(): string[] {

@@ -20,11 +20,12 @@ const columns = [
   {
     title: "Resources",
     links: [
-      { label: "Changelog", href: "/changelog" },
+      { label: "Browser Changelog", href: "/browser/changelog" },
+      { label: "VPN Changelog", href: "/vpn/changelog" },
       { label: "Donate", href: "/donate" },
       {
         label: "Privacy Policy",
-        href: "https://www.melvinjonesrepol.com/legal/privacy-policy",
+        href: "https://www.repolindustries.com/legal/privacy-policy",
       },
       {
         label: "Terms of Service",
@@ -32,7 +33,7 @@ const columns = [
       },
       {
         label: "Cookie Policy",
-        href: "https://www.melvinjonesrepol.com/legal/cookie-policy",
+        href: "https://www.repolindustries.com/legal/cookie-policy",
       },
     ],
   },
@@ -53,7 +54,6 @@ export default function Footer() {
     <footer id="community" className="border-t border-border bg-background">
       <div className="mx-auto max-w-6xl px-5 py-10 sm:py-14">
         <section className="relative overflow-hidden rounded-3xl border border-border bg-surface px-6 py-8 shadow-[var(--shadow)] sm:px-8 sm:py-10">
-          <div className="pointer-events-none absolute -right-16 -top-16 size-56 rounded-full bg-primary/10 blur-3xl" />
           <div className="relative grid gap-7 lg:grid-cols-[minmax(0,0.9fr)_minmax(24rem,1.1fr)] lg:items-center lg:gap-12">
             <div>
               <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
@@ -71,10 +71,10 @@ export default function Footer() {
         <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-5">
             <p className="text-xl font-semibold tracking-tight text-foreground">
-              Webvium
+              The Webvium Project
             </p>
             <p className="mt-3 max-w-sm text-sm leading-6 text-muted lg:max-w-md">
-              Lightweight software for a faster, more private web.
+              Lightweight Software Built For Speed
             </p>
             <div className="mt-6 flex items-center gap-2">
               {social.map((item) => (
@@ -117,12 +117,12 @@ export default function Footer() {
           <span>© 2026 Webvium. All rights reserved.</span>
           <CookiePreference />
           <span>
-            Built and designed by{" "}
+            A product of{" "}
             <Link
-              href="https://www.melvinjonesrepol.com"
+              href="https://www.repolindustries.com"
               className="text-foreground transition-opacity hover:opacity-80"
             >
-              melvinjonesrepol.com
+              Repol Industries
             </Link>
           </span>
         </div>
