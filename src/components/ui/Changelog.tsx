@@ -22,7 +22,10 @@ interface Props {
   subheading: string;
   intro: string;
   releases: Release[];
-  shots?: { src: string; alt: string }[];
+  shots?: Extract<
+    ComponentProps<typeof HeroMedia>,
+    { type: "phones" }
+  >["shots"];
   closingTitle: string;
   closingText: string;
   cta: { label: string; href: string };
