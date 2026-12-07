@@ -36,9 +36,9 @@ const extensions: Extension[] = [
     github_url: "https://github.com/webvium/browser-storage-inspector",
   },
   {
-    name: "Webvium Ad Blocker",
+    name: "Webvium adblocker",
     description:
-      "Brought to you by Webvium, the ad blocker that makes the web a better place.",
+      "Brought to you by Webvium, the adblocker that makes the web a better place.",
     github_url: "https://github.com/webvium/webvium-ad-blocker-extension",
   },
 ];

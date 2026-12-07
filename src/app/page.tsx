@@ -30,7 +30,7 @@ const projects = [
   {
     name: "Webvium Browser",
     description:
-      "The flagship Android web browser. A calm new interface, a built-in ad blocker, smart search, and experimental extensions in an app of about 300 KB.",
+      "The flagship Android web browser. A calm new interface, a built-in adblocker, smart search, and experimental extensions in an app of about 300 KB.",
     status: "Active",
     href: "/browser",
   },
@@ -75,7 +75,7 @@ const features = [
     icon: faShieldHalved,
     title: "Private by default",
     description:
-      "The built-in ad blocker uses over 100,000 filter rules and shows live counts of what it blocked on each page. Webvium does not collect your browsing history and needs no account.",
+      "The built-in adblocker uses over 100,000 filter rules and shows live counts of what it blocked on each page. Webvium does not collect your browsing history and needs no account.",
   },
   {
     icon: faSliders,
@@ -238,7 +238,7 @@ export default function Home() {
               className="mt-6 max-w-xl text-base leading-7 text-muted sm:text-lg"
             >
               Webvium Browser is a free Android browser of about 300 KB with a
-              built-in ad blocker, smart search, and no account required. It is
+              built-in adblocker, smart search, and no account required. It is
               part of a small, independent set of tools that includes Web App
               and open-source extensions for desktop browsers.
             </Reveal>

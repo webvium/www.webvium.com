@@ -27,14 +27,14 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Browser - Webvium",
   description:
-    "Webvium Browser is a free, lightweight Android web browser of about 300 KB, with a built-in ad blocker, smart search, experimental extensions, and no account required. Runs on Android 5.0 and later.",
+    "Webvium Browser is a free, lightweight Android web browser of about 300 KB, with a built-in adblocker, smart search, experimental extensions, and no account required. Runs on Android 5.0 and later.",
   alternates: {
     canonical: "https://www.webvium.com/browser",
   },
   openGraph: {
     title: "Browser - Webvium",
     description:
-      "Webvium Browser is a free, lightweight Android web browser of about 300 KB, with a built-in ad blocker, smart search, experimental extensions, and no account required. Runs on Android 5.0 and later.",
+      "Webvium Browser is a free, lightweight Android web browser of about 300 KB, with a built-in adblocker, smart search, experimental extensions, and no account required. Runs on Android 5.0 and later.",
     url: "https://www.webvium.com/browser",
     siteName: "Webvium",
     images: [
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Browser - Webvium",
     description:
-      "Webvium Browser is a free, lightweight Android web browser of about 300 KB, with a built-in ad blocker, smart search, experimental extensions, and no account required. Runs on Android 5.0 and later.",
+      "Webvium Browser is a free, lightweight Android web browser of about 300 KB, with a built-in adblocker, smart search, experimental extensions, and no account required. Runs on Android 5.0 and later.",
     images: ["https://www.webvium.com/images/webvium-banner.png"],
     creator: "@mrepol742",
   },
@@ -67,7 +67,7 @@ const features = [
   },
   {
     icon: faShieldHalved,
-    title: "Built-in ad blocker",
+    title: "Built-in adblocker",
     description:
       "Ads and trackers are blocked with over 100,000 filter rules. Live counts show what was blocked on each page, every blocked address is listed, and one switch turns blocking on or off for any site.",
   },
@@ -105,7 +105,7 @@ const features = [
     icon: faHardDrive,
     title: "Storage you control",
     description:
-      "The Manage Space screen shows exactly what Webvium stores. Clear history, search history, the downloads list, cache, cookies, and ad blocker lists separately, whenever you want.",
+      "The Manage Space screen shows exactly what Webvium stores. Clear history, search history, the downloads list, cache, cookies, and adblocker lists separately, whenever you want.",
   },
 ];
 
@@ -123,7 +123,7 @@ const steps = [
   {
     title: "Start browsing",
     description:
-      "Open Webvium and start browsing right away. The ad blocker is already on, and there is no account or setup wizard.",
+      "Open Webvium and start browsing right away. The adblocker is already on, and there is no account or setup wizard.",
   },
   {
     title: "Make it your default browser (optional)",
@@ -174,8 +174,7 @@ const gallery = [
 
 const requirements = [
   { label: "Operating system", value: "Android 5.0 (Lollipop) and later" },
-  { label: "Current version", value: "4.0.1" },
-  { label: "Install size", value: "About 300 KB" },
+  { label: "Install size", value: "About 500 KB" },
   { label: "Rendering engine", value: "Android System WebView (Chromium)" },
   { label: "Price", value: "Free, no in-app purchases" },
   { label: "Account", value: "Not required" },
@@ -187,7 +186,7 @@ const faqs = [
   {
     question: "What is Webvium Browser?",
     answer:
-      "Webvium Browser is a free, lightweight web browser for Android, developed independently since 2018. The app is only about 300 KB, blocks ads and trackers with a built-in ad blocker, and does not require an account.",
+      "Webvium Browser is a free, lightweight web browser for Android, developed independently since 2018. The app is only about 300 KB, blocks ads and trackers with a built-in adblocker, and does not require an account.",
   },
   {
     question: "Why is Webvium so small?",
@@ -211,9 +210,9 @@ const faqs = [
       "Older Webvium versions are not compatible with the 4.x releases. Version 4 uses a new package name, so older installs will not update to it automatically. Install the current version from Google Play or Uptodown instead.",
   },
   {
-    question: "Does the ad blocker need setup?",
+    question: "Does the adblocker need setup?",
     answer:
-      "No. The ad blocker is on by default with over 100,000 filter rules. You can see what was blocked on each page and turn blocking off for any site with one switch.",
+      "No. The adblocker is on by default with over 100,000 filter rules. You can see what was blocked on each page and turn blocking off for any site with one switch.",
   },
   {
     question: "What are Webvium extensions?",
@@ -228,7 +227,7 @@ const faqs = [
   {
     question: "How do I free up space used by Webvium?",
     answer:
-      "Open the Manage Space screen. It shows exactly what Webvium stores and lets you clear history, search history, the downloads list, cache, cookies, and ad blocker lists separately.",
+      "Open the Manage Space screen. It shows exactly what Webvium stores and lets you clear history, search history, the downloads list, cache, cookies, and adblocker lists separately.",
   },
   {
     question: "Will it work on an old phone?",
@@ -256,7 +255,7 @@ export default function WebviumBrowser() {
           {
             ...browserApp,
             description:
-              "A free, lightweight Android web browser of about 300 KB with a built-in ad blocker, smart search, experimental user script extensions, and no account required.",
+              "A free, lightweight Android web browser of about 300 KB with a built-in adblocker, smart search, experimental user script extensions, and no account required.",
             featureList: features.map((feature) => feature.title),
           },
           faqPage(faqs),
@@ -274,15 +273,15 @@ export default function WebviumBrowser() {
               delay={80}
               className="text-4xl font-semibold leading-tight sm:text-6xl lg:text-5xl"
             >
-              Webvium Browser: a fast Android browser in about 300 KB
+              Webvium Browser: a fast Android browser in about 500 KB
             </Reveal>
             <Reveal
               as="p"
               delay={160}
               className="mt-6 max-w-2xl text-base text-muted sm:text-lg"
             >
-              Webvium 4 brings a calm new dark interface, a built-in ad blocker
-              with over 100,000 filter rules, smart search, and experimental
+              Webvium 4 brings a calm new interface, a built-in adblocker with
+              over 100,000 filter rules, smart search, and experimental
               extensions. It needs no account, runs on Android 5.0 and later,
               and has been developed independently since 2018.
             </Reveal>
@@ -315,7 +314,7 @@ export default function WebviumBrowser() {
                 },
                 {
                   src: "/images/04-screenshot-1080x1920.png",
-                  alt: "Webvium ad blocker panel showing blocked requests on a page",
+                  alt: "Webvium adblocker panel showing blocked requests on a page",
                 },
               ]}
             />
@@ -379,10 +378,10 @@ export default function WebviumBrowser() {
             </Reveal>
             <Reveal as="p" delay={260}>
               Version 4 rebuilt the interface around speed and a clean, simple
-              look: a calm dark theme, quick search, and the tools you actually
-              use gathered in one menu. The result is a browser that installs in
-              seconds, opens quickly, and stays out of your way, even on older
-              hardware with limited memory.
+              look: a calm light/dark theme, quick search, and the tools you
+              actually use gathered in one menu. The result is a browser that
+              installs in seconds, opens quickly, and stays out of your way,
+              even on older hardware with limited memory.
             </Reveal>
           </div>
         </div>
@@ -418,7 +417,7 @@ export default function WebviumBrowser() {
       <section className={sectionAlt}>
         <div className={innerClass}>
           <Reveal as="h2" className="text-3xl font-semibold sm:text-4xl">
-            Screenshots of Webvium on Android
+            Screenshots of Webvium Browser on Android
           </Reveal>
           <div className="mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {gallery.map((src, i) => (

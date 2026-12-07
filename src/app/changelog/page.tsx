@@ -42,7 +42,7 @@ const changelog = [
     date: "September 2026",
     title: "A new Webvium",
     description:
-      "A major update with a new interface and user experience: a calm dark theme, smart search with suggestions and voice search, an ad blocker with live per-page counts and a per-site switch, experimental user script extensions, a single menu for everyday tools, and a Manage Space screen. Webvium 4 also uses a new package name and is released on Google Play, with Uptodown following Play Store releases as a separately signed build.",
+      "A major update with a new interface and user experience: a calm dark theme, smart search with suggestions and voice search, an adblocker with live per-page counts and a per-site switch, experimental user script extensions, a single menu for everyday tools, and a Manage Space screen. Webvium 4 also uses a new package name and is released on Google Play, with Uptodown following Play Store releases as a separately signed build.",
   },
   {
     version: "3.1.3",

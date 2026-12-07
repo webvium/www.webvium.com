@@ -92,7 +92,7 @@ const beyond = [
   {
     title: "Browser extensions",
     description:
-      "Open-source productivity and developer tools for Chromium-based desktop browsers such as Chrome, Edge, and Brave, including an ad blocker, a floating console, and a storage inspector.",
+      "Open-source productivity and developer tools for Chromium-based desktop browsers such as Chrome, Edge, and Brave, including an adblocker, a floating console, and a storage inspector.",
   },
 ];
 
