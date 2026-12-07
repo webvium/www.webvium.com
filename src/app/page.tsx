@@ -5,8 +5,8 @@ import {
   faArrowRight,
   faBolt,
   faShieldHalved,
-  faSliders,
-  faCubes,
+  faFeather,
+  faWindowMaximize,
 } from "@fortawesome/free-solid-svg-icons";
 import {
   faFacebook,
@@ -16,7 +16,6 @@ import {
 import Reveal from "@/components/common/Reveal";
 import Accordion from "@/components/ui/Accordion";
 import Marquee from "@/components/ui/Marquee";
-import HeroMedia from "@/components/common/HeroMedia";
 import JsonLd, {
   SITE_URL,
   browserApp,
@@ -26,91 +25,51 @@ import JsonLd, {
 } from "@/components/common/metadata/JsonLd";
 import extensions from "@/lib/extensions";
 
-const projects = [
+const products = [
   {
     name: "Webvium Browser",
     description:
-      "The flagship Android web browser. A calm new interface, a built-in adblocker, smart search, and experimental extensions in an app of about 300 KB.",
-    status: "Active",
-    href: "/browser",
-  },
-  {
-    name: "Web App",
-    description:
-      "An open-source Android template, written in Kotlin with Jetpack Compose, that turns any website into an installable Android app with downloads, deep links, and fullscreen video support.",
-    status: "Active",
-    href: "/downloads",
-  },
-  {
-    name: "Webvium Launcher",
-    description:
-      "A minimal Android home screen launcher that applies the same lightweight approach as the browser. Currently in development.",
-    status: "In development",
-    href: "/downloads",
+      "A free Android browser of about 300 KB with a built-in adblocker, smart search, private tabs, and no account required.",
+    link: { label: "Explore the browser", href: "/browser" },
   },
   {
     name: "Webvium VPN",
     description:
-      "First launched as an experiment in 2023, now under rework. This time it is being built as the lightest VPN for Android.",
-    status: "Under rework",
-    href: "/vpn",
+      "A lightweight VPN for Android, designed with the same focus on speed, simplicity, and privacy.",
+    link: { label: "Learn about the VPN", href: "/vpn" },
   },
   {
-    name: "Webvium Search",
+    name: "Extensions",
     description:
-      "A search homepage that served as the browser's default start page from 2024 until it was replaced by a native homepage in 2026.",
-    status: "Archived",
-    href: "/about",
-  },
-];
-
-const features = [
-  {
-    icon: faBolt,
-    title: "Fast on any phone",
-    description:
-      "Webvium renders pages with the Android System WebView already on your device instead of shipping its own engine, so the app stays tiny and opens quickly, even on older or low-memory phones.",
+      "Free, open-source extensions for Chrome, Edge, Brave, and other Chromium-based desktop browsers.",
+    link: { label: "Browse extensions", href: "/#extensions" },
   },
   {
-    icon: faShieldHalved,
-    title: "Private by default",
+    name: "More to come",
     description:
-      "The built-in adblocker uses over 100,000 filter rules and shows live counts of what it blocked on each page. Webvium does not collect your browsing history and needs no account.",
-  },
-  {
-    icon: faSliders,
-    title: "Settings you can tune",
-    description:
-      "Adjust theme, display, and background, control data, cookies, and location, and tune accessibility, downloads, captions, security, and JavaScript to match how you browse.",
-  },
-  {
-    icon: faCubes,
-    title: "Tools built in",
-    description:
-      "Private tabs, find in page, desktop site mode, developer tools, user script extensions, and a Manage Space screen for clearing stored data are part of the app, not add-ons.",
+      "Webvium is growing. New tools will join the family, built to stay small and focused.",
+    link: { label: "Follow development", href: "#follow" },
   },
 ];
 
 const principles = [
   {
-    title: "No third-party dependencies",
+    icon: faFeather,
+    title: "Small by design",
     description:
-      "Webvium is built without third-party libraries or heavy frameworks. Each component is written for a specific job, which keeps the app small, easier to audit, and quicker to update when Android changes.",
+      "Each product is built for a clear job and kept light, so it takes less space on your device.",
   },
   {
-    title: "Privacy by default",
+    icon: faShieldHalved,
+    title: "Privacy first",
     description:
-      "There is no account to create and no analytics inside the browser. Protection is switched on from the first launch rather than hidden in settings.",
+      "We build with privacy in mind from the start, not as a setting you have to go looking for.",
   },
   {
-    title: "Modern security",
+    icon: faBolt,
+    title: "Simple and fast",
     description:
-      "Webvium targets current Android SDK requirements and relies on the system WebView, which receives security updates through Google Play independently of the app.",
-  },
-  {
-    title: "A calm, focused interface",
-    description:
-      "Webvium 4 introduced a new dark interface built around speed and simplicity. Search, tabs, and the tools you use most are a tap away, and everything else stays out of your way.",
+      "Calm interfaces that keep the tools you use close and everything else out of your way.",
   },
 ];
 
@@ -118,47 +77,22 @@ const faqs = [
   {
     question: "What is Webvium?",
     answer:
-      "Webvium is an independent software project best known for Webvium Browser, a free, lightweight, privacy-focused web browser for Android. The project also includes Web App, an open-source template for turning websites into Android apps, and a set of open-source extensions for Chromium desktop browsers.",
+      "Webvium is a family of lightweight, privacy-focused software. It includes Webvium Browser for Android, Webvium VPN, Web App, an open-source template for turning websites into Android apps, and open-source browser extensions, with more to come.",
   },
   {
     question: "Is Webvium free?",
     answer:
-      "Yes. Webvium Browser, Web App, and the browser extensions are free to download and use. There is no paid tier and no core feature behind a paywall.",
-  },
-  {
-    question: "How big is Webvium Browser?",
-    answer:
-      "The app is only about 300 KB. Webvium stays small because it uses the Android System WebView already installed on your phone instead of bundling a separate browser engine.",
-  },
-  {
-    question: "What Android version do I need?",
-    answer:
-      "Webvium Browser runs on Android 5.0 (Lollipop) and later, which covers nearly every Android phone and tablet still in use.",
-  },
-  {
-    question: "Does Webvium collect my data?",
-    answer:
-      "No. The browser does not track, collect, or share your browsing activity. It does not require an account, and there are no analytics built into the app.",
+      "Webvium Browser, Web App, and the browser extensions are free to download and use.",
   },
   {
     question: "Is Webvium open source?",
     answer:
-      "Web App and the browser extensions are open source on GitHub. Webvium Browser is developed independently with private source code and is distributed for free through Google Play and Uptodown.",
-  },
-  {
-    question: "Can I switch between the Google Play and Uptodown versions?",
-    answer:
-      "Not by updating. The Google Play and Uptodown builds are signed differently, so the Uptodown version cannot update the Google Play version, and Google Play cannot update the Uptodown version. To switch, uninstall Webvium and reinstall it from the store you want to use.",
-  },
-  {
-    question: "How often is Webvium updated?",
-    answer:
-      "Webvium uses a rolling-release model, so fixes and improvements ship continuously instead of waiting for large scheduled versions. The changelog lists every notable release.",
+      "Web App and the browser extensions are open source on GitHub. Webvium Browser has private source code and is distributed for free through Google Play and Uptodown.",
   },
   {
     question: "Where do I get support?",
     answer:
-      "Use the in-app report screen to send bug reports and crash logs, open an issue on GitHub, or reach the project through the Webvium pages on Facebook and YouTube.",
+      "Open an issue on GitHub or reach us through the Webvium pages on Facebook and YouTube. Webvium Browser also has an in-app report screen.",
   },
   {
     question: "How do I install an extension from GitHub?",
@@ -220,111 +154,67 @@ export default function Home() {
       <section className={`${section} relative overflow-hidden`}>
         <div className="dot-grid pointer-events-none absolute inset-0 opacity-70" />
 
-        <div
-          className={`relative ${innerClass} grid items-center gap-14 lg:grid-cols-1`}
-        >
-          <div>
-            <Reveal
-              as="h1"
-              delay={80}
-              className="text-4xl font-semibold leading-tight sm:text-6xl lg:text-5xl"
+        <div className="relative mx-auto w-full max-w-3xl text-center">
+          <Reveal
+            as="h1"
+            delay={80}
+            className="text-4xl font-semibold leading-tight sm:text-6xl"
+          >
+            Lightweight software for a faster, more private web
+          </Reveal>
+          <Reveal
+            as="p"
+            delay={160}
+            className="mx-auto mt-6 max-w-xl text-base leading-7 text-muted sm:text-lg"
+          >
+            Webvium is a growing family of tools: a browser, a VPN, extensions,
+            and more to come.
+          </Reveal>
+          <Reveal
+            delay={240}
+            className="mt-10 flex flex-col justify-center gap-3 sm:flex-row"
+          >
+            <Link
+              href="#products"
+              className="flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 font-medium text-primary-contrast transition-transform hover:scale-[1.03] active:scale-95"
             >
-              Webvium, a lightweight and private web browser for Android
-            </Reveal>
-
-            <Reveal
-              as="p"
-              delay={160}
-              className="mt-6 max-w-xl text-base leading-7 text-muted sm:text-lg"
+              Explore products
+              <FontAwesomeIcon icon={faArrowRight} />
+            </Link>
+            <Link
+              href="/downloads"
+              className="flex items-center justify-center gap-2 rounded-full border border-border px-6 py-3 font-medium transition-colors hover:bg-surface-2"
             >
-              Webvium Browser is a free Android browser of about 300 KB with a
-              built-in adblocker, smart search, and no account required. It is
-              part of a small, independent set of tools that includes Web App
-              and open-source extensions for desktop browsers.
-            </Reveal>
-
-            <Reveal
-              delay={240}
-              className="mt-10 flex flex-col gap-3 sm:flex-row"
-            >
-              <Link
-                href="/downloads"
-                className="flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 font-medium text-primary-contrast transition-transform hover:scale-[1.03] active:scale-95 sm:w-auto"
-              >
-                <FontAwesomeIcon icon={faDownload} />
-                Download Webvium
-              </Link>
-
-              <Link
-                href="/browser"
-                className="flex w-full items-center justify-center gap-2 rounded-full border border-border px-6 py-3 font-medium transition-colors hover:bg-surface-2 sm:w-auto"
-              >
-                See browser features
-                <FontAwesomeIcon icon={faArrowRight} />
-              </Link>
-            </Reveal>
-          </div>
-
-          <Reveal delay={200}>
-            <HeroMedia
-              type="video"
-              src="/videos/webvium-promo-15s.mp4"
-              poster="/images/00-feature-graphic-1024x500.png"
-              label="Webvium Browser promo video showing the new interface"
-            />
+              <FontAwesomeIcon icon={faDownload} />
+              Downloads
+            </Link>
           </Reveal>
         </div>
       </section>
 
-      <section id="features" className={sectionAlt}>
+      <section id="products" className={sectionAlt}>
         <div className={innerClass}>
           <Reveal as="h2" className="text-3xl font-semibold sm:text-4xl">
-            What Webvium Browser does differently
+            Webvium products
           </Reveal>
           <Reveal as="p" delay={80} className="mt-3 max-w-2xl text-muted">
-            Most Android browsers download tens of megabytes and rely on
-            extensions or separate apps for privacy. Webvium puts ad blocking,
-            smart search, and everyday tools inside one small app.
+            One approach across everything we make: light, private, and easy to
+            use.
           </Reveal>
-
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {features.map((feature, i) => (
-              <Reveal key={feature.title} delay={i * 80} className="card p-6">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-soft text-primary">
-                  <FontAwesomeIcon icon={feature.icon} />
-                </span>
-                <h3 className="mt-4 text-lg font-semibold">{feature.title}</h3>
-                <p className="mt-2 text-sm text-muted">{feature.description}</p>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="ecosystem" className={section}>
-        <div className={innerClass}>
-          <Reveal as="h2" className="text-3xl font-semibold sm:text-4xl">
-            Webvium projects for Android and the web
-          </Reveal>
-          <Reveal as="p" delay={80} className="mt-3 max-w-2xl text-muted">
-            Webvium started as a single browser and grew into a handful of
-            focused projects. Some are active, two are being built or rebuilt,
-            and one has been retired after serving its purpose.
-          </Reveal>
-
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {projects.map((project, i) => (
-              <Reveal key={project.name} delay={i * 70}>
+            {products.map((product, i) => (
+              <Reveal key={product.name} delay={i * 80}>
                 <Link
-                  href={project.href}
-                  className="card group flex h-full flex-col p-6 transition-transform hover:-translate-y-1"
+                  href={product.link.href}
+                  className="card flex h-full flex-col p-6 transition-transform hover:-translate-y-1"
                 >
-                  <h3 className="text-lg font-semibold">{project.name}</h3>
+                  <h3 className="mt-1 text-lg font-semibold">{product.name}</h3>
                   <p className="mt-2 flex-1 text-sm text-muted">
-                    {project.description}
+                    {product.description}
                   </p>
-                  <span className="mt-4 text-sm text-muted">
-                    {project.status}
+                  <span className="mt-5 flex items-center gap-2 text-sm font-medium text-primary">
+                    {product.link.label}
+                    <FontAwesomeIcon icon={faArrowRight} />
                   </span>
                 </Link>
               </Reveal>
@@ -364,25 +254,20 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <section id="principles" className={sectionAlt}>
+      <section id="principles" className={section}>
         <div className={innerClass}>
           <Reveal as="h2" className="text-3xl font-semibold sm:text-4xl">
-            Why a lightweight browser matters
+            What every Webvium product aims for
           </Reveal>
-          <Reveal as="p" delay={80} className="mt-3 max-w-2xl text-muted">
-            A smaller app takes less storage, starts faster, and uses less
-            memory and battery. That matters most on budget and older phones,
-            where a heavy browser can make the whole device feel slow.
-          </Reveal>
-
-          <div className="mt-12 grid gap-4 sm:grid-cols-2">
+          <div className="mt-12 grid gap-4 md:grid-cols-3">
             {principles.map((principle, i) => (
-              <Reveal
-                key={principle.title}
-                delay={(i % 2) * 80}
-                className="card p-6"
-              >
-                <h3 className="text-lg font-semibold">{principle.title}</h3>
+              <Reveal key={principle.title} delay={i * 80} className="card p-6">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-soft text-primary">
+                  <FontAwesomeIcon icon={principle.icon} />
+                </span>
+                <h3 className="mt-4 text-lg font-semibold">
+                  {principle.title}
+                </h3>
                 <p className="mt-2 text-sm text-muted">
                   {principle.description}
                 </p>
@@ -392,7 +277,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="faq" className={section}>
+      <section id="faq" className={sectionAlt}>
         <div className="mx-auto w-full max-w-2xl">
           <Reveal as="h2" className="text-3xl font-semibold sm:text-4xl">
             Frequently asked questions about Webvium
@@ -403,7 +288,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="follow" className={sectionAlt}>
+      <section id="follow" className={section}>
         <div className={innerClass}>
           <Reveal as="h2" className="text-3xl font-semibold sm:text-4xl">
             Follow Webvium development
@@ -436,15 +321,15 @@ export default function Home() {
         <div className="dot-grid pointer-events-none absolute inset-0 opacity-70" />
         <div className="relative mx-auto w-full max-w-2xl text-center">
           <Reveal as="h2" className="text-3xl font-semibold sm:text-5xl">
-            Download Webvium Browser for Android
+            Get started with Webvium
           </Reveal>
           <Reveal
             as="p"
             delay={80}
             className="mx-auto mt-5 max-w-md text-muted"
           >
-            Free, no account needed, and small enough to install in seconds on
-            any phone running Android 5.0 or later.
+            Download the browser and extensions today, and watch for what comes
+            next.
           </Reveal>
           <Reveal delay={160} className="mt-10">
             <Link
@@ -452,7 +337,7 @@ export default function Home() {
               className="inline-flex items-center gap-2 rounded-full bg-primary px-8 py-4 font-medium text-primary-contrast transition-transform hover:scale-[1.03] active:scale-95"
             >
               <FontAwesomeIcon icon={faDownload} />
-              Download now
+              View downloads
             </Link>
           </Reveal>
         </div>

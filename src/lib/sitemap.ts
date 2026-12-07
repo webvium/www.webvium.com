@@ -14,6 +14,7 @@ export const STATIC_ROUTES = [
   "/downloads",
   "/vpn",
   "/vpn/changelog",
+  "/extensions/awesome-new-tab",
 ] as const;
 
 function getExtensionIds(): string[] {
